@@ -1,0 +1,5 @@
+# dbt directories to ignore
+dbt_modules/
+target/
+logs/
+profiles.yml
